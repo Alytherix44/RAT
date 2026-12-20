@@ -1,2 +1,2 @@
 # RAT
-RAT for linux, windows with persistence 
+RAT for Linux and Windows with persistence 
